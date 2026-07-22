@@ -136,7 +136,7 @@ const EXPERIENCE = [
     "Completed a one-month Data Science internship, where I worked on data preprocessing, exploratory data analysis (EDA), machine learning models, and Python-based data visualization using libraries such as Pandas, NumPy, Matplotlib, and Scikit-learn.",
 }, 
 {
-  period: "3nd Year",
+  period: "3rd Year",
   role: "Machine Learning & AI Intern",
   org: "InfoByte",
   detail:
