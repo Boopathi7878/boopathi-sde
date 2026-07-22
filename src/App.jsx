@@ -43,22 +43,22 @@ const SKILLS = [
   {
     category: "Languages & Fundamentals",
     icon: Braces,
-    items: ["Python", "C", "DSA", "OOPS"],
+    items: ["Python", "C", "DSA", "OOPS" , "Machine Learning" , "Deep Learning" , "NLP"],
   },
   {
     category: "Systems & Data",
     icon: Database,
-    items: ["DBMS", "REST APIs"],
+    items: ["DBMS", "REST APIs" , "Algorithms" ,  "Operating Systems" , "Computer Networks" ],
   },
   {
     category: "DevOps & Tools",
     icon: Boxes,
-    items: ["Docker", "Kubernetes"],
+    items: ["Docker", "Kubernetes" , "Git", "Linux" , "CI/CD" , "Render" , "Netlify" , "Postman"],
   },
   {
     category: "Practices",
     icon: Workflow,
-    items: ["Agile"],
+    items: ["Agile" , "TDD" , "Clean Code" , "Code Reviews" , "Debugging" , "Performance Optimization" , "Scalability" , "Version Control" ],
   },
 ];
 
@@ -99,6 +99,25 @@ const PROJECTS = [
     github: "https://github.com/Boopathi7878/class-companion",
     demo: "#",
   },
+  {
+  id: "05",
+  title: "Raspberry Pi Home Server",
+  description:
+    "A self-hosted Raspberry Pi home server featuring Docker container management, Portainer, OpenMediaVault (OMV), secure SSH access, real-time system monitoring, and network-attached storage for personal cloud and home lab services.",
+  stack: [
+    "Raspberry Pi 4",
+    "Debian",
+    "Docker",
+    "Docker Compose",
+    "OpenMediaVault",
+    "Portainer",
+    "SSH",
+    "Tailscale",
+    "Linux"
+  ],
+  github: "https://github.com/Boopathi7878/raspberry-pi-home-server",
+  demo: "#",
+}
 ];
 
 const EXPERIENCE = [
@@ -109,6 +128,22 @@ const EXPERIENCE = [
     detail:
       "Worked on GPU-accelerated Python programs using CUDA, optimizing performance-critical code during my second year of college.",
   },
+  {
+  period: "3rd Year",
+  role: "Data Science Intern",
+  org: "Oasis Infobyte",
+  detail:
+    "Completed a one-month Data Science internship, where I worked on data preprocessing, exploratory data analysis (EDA), machine learning models, and Python-based data visualization using libraries such as Pandas, NumPy, Matplotlib, and Scikit-learn.",
+}, 
+{
+  period: "3nd Year",
+  role: "Machine Learning & AI Intern",
+  org: "InfoByte",
+  detail:
+    "Completed a one-month internship in Machine Learning and Artificial Intelligence, developing predictive models, performing data preprocessing, feature engineering, model evaluation, and implementing AI solutions using Python, Scikit-learn, Pandas, NumPy, and Matplotlib.",
+},
+
+{}
 ];
 /* ============================================================ */
 
