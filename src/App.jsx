@@ -35,9 +35,8 @@ const PROFILE = {
     linkedin: "https://www.linkedin.com/in/boopathi-k-3708b8288/",
     github: "https://github.com/Boopathi7878",
     email: "https://mail.google.com/mail/?view=cm&fs=1&to=mailboopathik083@gmail.com",
-    resume: "https://drive.google.com/file/d/1hWMm9PHjzwIsFSFBguo0OrkYPkiZQtS7/view?usp=sharing",
   },
-};
+}; resume: "https://drive.google.com/file/d/1hWMm9PHjzwIsFSFBguo0OrkYPkiZQtS7/view?usp=sharing"
 
 const SKILLS = [
   {
